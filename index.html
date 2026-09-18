@@ -22,6 +22,21 @@
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); padding: 0.75rem; line-height: 1.5; }
 
+    /* 頂部免責警語卡片：紅色粗體 */
+    .notice-bar {
+      background: #fef2f2;
+      border: 1px solid #fca5a5;
+      border-left: 5px solid #dc2626;
+      color: #991b1b;
+      font-weight: bold;
+      border-radius: 10px;
+      padding: 0.65rem 0.85rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      box-shadow: 0 1px 4px rgba(220,38,38,0.08);
+    }
+
     /* 全局工具列：定位與時間 */
     .top-bar { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 0.75rem; margin-bottom: 0.85rem; display: flex; flex-direction: column; gap: 0.75rem; }
     @media (min-width: 640px) {
@@ -247,7 +262,12 @@
 </head>
 <body>
 
-  <!-- 全局狀態：GPS 與即時網路時間 -->
+  <!-- 免責警語：紅色粗體風格 -->
+  <div class="notice-bar">
+    🚨 <strong>系統聲明：</strong>此系統僅供參考，實際處置能力情形應依照醫院或指揮中心公告為準。
+  </div>
+
+  <!-- 全局狀態：定位與時間 -->
   <div class="top-bar">
     <div class="location-box">
       <span>📍 當前位置：<span id="locationStatus" style="color: var(--text-muted);">未定位</span></span>
@@ -515,7 +535,7 @@
       toxicology: "毒藥物緊急處置 (含血清)"
     };
 
-    // 醫院清單：全數替換為現場實地測量的急診救護車道/入口精準座標
+    // 醫院清單：急診救護車道/入口座標
     const hospitals = [
       {
         name: "林口長庚紀念醫院", level: "重度級", phone: "03-3281200 分機 2143", telUrl: "033281200,2143", lat: 25.060483929221167, lng: 121.36797985949696,
