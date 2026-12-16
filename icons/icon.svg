@@ -5,37 +5,52 @@
     </linearGradient>
     <radialGradient id="glowR"><stop offset="0" stop-color="#ff4d4d" stop-opacity="0.9"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/></radialGradient>
     <radialGradient id="glowB"><stop offset="0" stop-color="#7dd3fc" stop-opacity="0.9"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></radialGradient>
+    <clipPath id="body"><rect x="104" y="160" width="250" height="196" rx="20"/><path d="M330 200 H404 Q416 200 422 211 L452 268 Q458 279 458 292 V340 Q458 356 442 356 H330 Z"/></clipPath>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <!-- 速度線 -->
-  <g transform="translate(0 -20)"><g stroke="#ffffff" stroke-linecap="round" stroke-width="16">
+  <g transform="translate(0 -20)">
+  <g stroke="#ffffff" stroke-linecap="round" stroke-width="16">
     <line x1="34" y1="214" x2="92" y2="214" opacity="0.9"/>
     <line x1="18" y1="262" x2="92" y2="262" opacity="0.7"/>
     <line x1="44" y1="310" x2="92" y2="310" opacity="0.5"/>
   </g>
-  <!-- 地面陰影 -->
   <ellipse cx="270" cy="392" rx="190" ry="14" fill="#0b1a4a" opacity="0.35"/>
   <g transform="rotate(-4 270 300)">
-    <!-- 警示燈光暈 -->
     <circle cx="352" cy="176" r="46" fill="url(#glowR)"/>
     <circle cx="398" cy="176" r="46" fill="url(#glowB)"/>
-    <!-- 車廂 -->
-    <rect x="104" y="160" width="250" height="196" rx="20" fill="#ffffff"/>
-    <!-- 車頭 -->
-    <path fill="#ffffff" d="M330 200 H404 Q416 200 422 211 L452 268 Q458 279 458 292 V340 Q458 356 442 356 H330 Z"/>
-    <!-- 車窗 -->
+    <g fill="#ffffff"><rect x="104" y="160" width="250" height="196" rx="20"/><path d="M330 200 H404 Q416 200 422 211 L452 268 Q458 279 458 292 V340 Q458 356 442 356 H330 Z"/></g>
     <path fill="#93c5fd" d="M352 216 H398 Q405 216 409 223 L432 268 H352 Z"/>
-    <!-- 紅色腰線 -->
-    <rect x="104" y="296" width="354" height="22" fill="#dc2626"/>
-    <!-- 警示燈 -->
+    <g clip-path="url(#body)">
+      <rect x="104.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="133.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="163.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="192.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="222.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="251.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="281.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="310.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="340.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="369.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="399.00" y="284" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="428.50" y="284" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="104.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="133.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="163.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="192.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="222.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="251.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="281.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="310.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="340.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="369.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+      <rect x="399.00" y="312" width="30.10" height="28.4" fill="#e6f20a"/>
+      <rect x="428.50" y="312" width="30.10" height="28.4" fill="#dc2626"/>
+    </g>
     <rect x="336" y="182" width="30" height="20" rx="6" fill="#ef4444"/>
     <rect x="384" y="182" width="30" height="20" rx="6" fill="#38bdf8"/>
     <rect x="364" y="186" width="22" height="14" rx="4" fill="#e5e7eb"/>
-    <!-- 119 -->
-    <text x="222" y="270" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="78" fill="#dc2626">119</text>
-    <!-- 車燈 -->
-    <rect x="446" y="300" width="12" height="16" rx="4" fill="#fde047"/>
-    <!-- 輪子 -->
+    <text x="222" y="258" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="74" fill="#dc2626">119</text>
+    <rect x="446" y="268" width="12" height="14" rx="4" fill="#fde047"/>
     <circle cx="178" cy="358" r="40" fill="#1e3a8a"/>
     <circle cx="386" cy="358" r="40" fill="#1e3a8a"/>
     <circle cx="178" cy="358" r="32" fill="#111827"/>
@@ -43,4 +58,5 @@
     <circle cx="178" cy="358" r="13" fill="#cbd5e1"/>
     <circle cx="386" cy="358" r="13" fill="#cbd5e1"/>
   </g>
-</g></svg>
+  </g>
+</svg>
